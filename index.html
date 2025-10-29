@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>글로컬브릿지 김해 | 문화예술 상생 플랫폼</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@300;400;500;700;900&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Noto Sans KR', sans-serif;
+        }
+        /* 히어로 섹션 그라디언트 오버레이 */
+        .hero-overlay {
+            background: linear-gradient(to top, rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.3));
+        }
+        .section-title {
+            @apply text-3xl md:text-4xl font-bold text-gray-800 mb-4 text-center;
+        }
+        .section-subtitle {
+            @apply text-lg text-gray-600 mb-12 text-center max-w-3xl mx-auto;
+        }
+        .card {
+            @apply bg-white rounded-xl shadow-lg overflow-hidden transition-all duration-300 hover:shadow-2xl hover:-translate-y-1;
+        }
+        .fade-in-up {
+            animation: fadeInUp 0.8s ease-out forwards;
+            opacity: 0;
+        }
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+<body class="bg-gray-50">
+
+    <!-- 네비게이션 바 -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="text-2xl font-bold text-teal-700">
+                Glocal Bridge GIMHAE
+            </div>
+            <div class="hidden md:flex space-x-6">
+                <a href="#vision" class="text-gray-600 hover:text-teal-600 font-medium">핵심 비전</a>
+                <a href="#assets" class="text-gray-600 hover:text-teal-600 font-medium">김해의 자산</a>
+                <a href="#strategy" class="text-gray-600 hover:text-teal-600 font-medium">융합 전략</a>
+                <a href="#school" class="text-gray-600 hover:text-teal-600 font-medium">글로컬 아트 스쿨</a>
+                <a href="#network" class="text-gray-600 hover:text-teal-600 font-medium">연결과 확장</a>
+            </div>
+            <button class="md:hidden text-gray-700">
+                <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7" />
+                </svg>
+            </button>
+        </nav>
+    </header>
+
+    <!-- 히어로 섹션 -->
+    <section class="relative h-[60vh] md:h-[70vh] flex items-center justify-center text-white text-center px-6">
+        <div class="absolute inset-0">
+            <img src="https://placehold.co/1600x900/40968D/FFFFFF?text=Glocal+Culture+Fusion" 
+                 onerror="this.src='https://placehold.co/1600x900/40968D/FFFFFF?text=Gimhae+Culture+Hub'" 
+                 alt="문화 융합 추상 이미지" 
+                 class="w-full h-full object-cover">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+        <div class="relative z-10 fade-in-up">
+            <h1 class="text-4xl md:text-6xl font-extrabold mb-4">김해, 문화로 세계를 잇다</h1>
+            <p class="text-xl md:text-2xl font-light max-w-3xl mx-auto">
+                글로컬브릿지 문화예술 플랫폼: 모든 세대, 모든 민족이 화합하는 마당
+            </p>
+            <a href="#vision" class="mt-8 inline-block bg-teal-600 hover:bg-teal-700 text-white font-bold py-3 px-8 rounded-full text-lg transition-transform duration-300 hover:scale-105">
+                비전 자세히 보기
+            </a>
+        </div>
+    </section>
+
+    <!-- 1. 핵심 비전: 글로컬 5대 원칙 -->
+    <section id="vision" class="py-20 md:py-28 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">글로컬브릿지의 핵심 비전</h2>
+            <p class="section-subtitle">
+                청년과 이주민이 머무르고 싶은 도시, 문화예술로 되살아나는 김해.
+                우리는 5대 핵심 가치를 기반으로 새로운 문화 생태계를 구축합니다.
+            </p>
+            <div class="grid md:grid-cols-5 gap-8">
+                <!-- 5대 원칙 카드 -->
+                <div class="card p-6 text-center fade-in-up" style="animation-delay: 0.1s;">
+                    <div class="flex justify-center mb-4">
+                        <svg class="h-12 w-12 text-teal-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.5 18.75h-9m9 0a3 3 0 013 3h-15a3 3 0 013-3m9 0v-3.375c0-.621-.504-1.125-1.125-1.125h-6.75c-.621 0-1.125.504-1.125 1.125V18.75m9 0h-9" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">탁월성 (Excellence)</h3>
+                    <p class="text-gray-600 text-sm">세계적 수준의 독창적인 문화 콘텐츠 개발</p>
+                </div>
+                <div class="card p-6 text-center fade-in-up" style="animation-delay: 0.2s;">
+                    <div class="flex justify-center mb-4">
+                        <svg class="h-12 w-12 text-teal-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M13.19 8.688a4.5 4.5 0 011.242 7.244l-4.5 4.5a4.5 4.5 0 01-6.364-6.364l1.757-1.757m13.35-.622l1.757-1.757a4.5 4.5 0 00-6.364-6.364l-4.5 4.5a4.5 4.5 0 001.242 7.244" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">연결성 (Connectivity)</h3>
+                    <p class="text-gray-600 text-sm">가야-현재-미래, 민-관-이주민의 연결</p>
+                </div>
+                <div class="card p-6 text-center fade-in-up" style="animation-delay: 0.3s;">
+                    <div class="flex justify-center mb-4">
+                        <svg class="h-12 w-12 text-teal-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M16.023 9.348h4.992v-.001M2.985 19.644v-4.992m0 0h4.992m-4.993 0l3.181 3.183a8.25 8.25 0 0013.803-3.7M4.031 9.865a8.25 8.25 0 0113.803-3.7l3.181 3.182m0-4.991v4.99" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">지속성 (Sustainability)</h3>
+                    <p class="text-gray-600 text-sm">자생력 있는 문화예술 생태계 조성</p>
+                </div>
+                <div class="card p-6 text-center fade-in-up" style="animation-delay: 0.4s;">
+                    <div class="flex justify-center mb-4">
+                        <svg class="h-12 w-12 text-teal-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v4.5m0-4.5h4.5m-4.5 0L9 9M3.75 20.25v-4.5m0 4.5h4.5m-4.5 0L9 15M20.25 3.75h-4.5m4.5 0v4.5m0-4.5L15 9m4.5 11.25h-4.5m4.5 0v-4.5m0 4.5L15 15" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">확장성 (Scalability)</h3>
+                    <p class="text-gray-600 text-sm">김해를 넘어 전 세계로 확산되는 모델</p>
+                </div>
+                <div class="card p-6 text-center fade-in-up" style="animation-delay: 0.5s;">
+                    <div class="flex justify-center mb-4">
+                        <svg class="h-12 w-12 text-teal-600" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 18v-5.25m0 0a6.01 6.01 0 001.5-.189m-1.5.189a6.01 6.01 0 01-1.5-.189m3.75 7.478a12.06 12.06 0 01-3.75 0m3.75 0a12.06 12.06 0 00-3.75 0m9.75-4.125c0-1.02-.197-2.005-.57-2.928M18 18.75c0-1.02.197-2.005.57-2.928m-9.75 0c.373.923.57 1.908.57 2.928M3 18.75c0-1.02.197-2.005.57-2.928M12 6.75A2.25 2.25 0 0114.25 9v1.083m-4.5 0V9A2.25 2.25 0 019.75 6.75v-1.5A2.25 2.25 0 0112 3v1.5m0 2.25v-1.5" /></svg>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2">혁신성 (Innovation)</h3>
+                    <p class="text-gray-600 text-sm">경계를 허무는 새로운 문화예술 시도</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 2. 김해의 자산 (현재) -->
+    <section id="assets" class="py-20 md:py-28 bg-gray-50">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">우리의 출발점: 김해의 문화 자산</h2>
+            <p class="section-subtitle">
+                우리는 김해가 이미 가진 위대한 자산 위에 새로운 미래를 짓습니다.
+                역사, 사람, 그리고 인프라가 우리의 기반입니다.
+            </p>
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div class="card fade-in-up" style="animation-delay: 0.1s;">
+                    <img src="https://placehold.co/600x400/D9E5E4/333333?text=Gaya+Heritage" 
+                         onerror="this.src='https://placehold.co/600x400/D9E5E4/333333?text=Gaya+Heritage'"
+                         alt="가야 유적 이미지" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">가야의 역사 (Gaya History)</h3>
+                        <p class="text-gray-600">철의 왕국 가야의 독창적이고 개방적인 문화유산. </p>
+                    </div>
+                </div>
+                <div class="card fade-in-up" style="animation-delay: 0.2s;">
+                    <img src="https://placehold.co/600x400/D9E5E4/333333?text=Local+Festivals" 
+                         onerror="this.src='https://placehold.co/600x400/D9E5E4/333333?text=Local+Festivals'"
+                         alt="지역 축제 이미지" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">지역 축제 (Local Festivals)</h3>
+                        <p class="text-gray-600">가야문화축제, 분청도자기축제 등 기존의 풍부한 지역 문화 콘텐츠.</p>
+                    </div>
+                </div>
+                <div class="card fade-in-up" style="animation-delay: 0.3s;">
+                    <img src="https://placehold.co/600x400/D9E5E4/333333?text=Immigrant+Community" 
+                         onerror="this.src='https://placehold.co/600x400/D9E5E4/333333?text=Immigrant+Community'"
+                         alt="이주민 커뮤니티 이미지" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">이주민 커뮤니티 (Immigrant Community)</h3>
+                        <p class="text-gray-600">김해의 역동성을 더하는 다양한 국가의 문화와 사람들. '글로컬'의 핵심 동력.</p>
+                    </div>
+                </div>
+                <div class="card fade-in-up" style="animation-delay: 0.4s;">
+                    <img src="https://placehold.co/600x400/D9E5E4/333333?text=Arts+Infrastructure" 
+                         onerror="this.src='https://placehold.co/600x400/D9E5E4/333333?text=Arts+Infrastructure'"
+                         alt="김해 예술 인프라" class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2">문화 예술 인프라</h3>
+                        <p class="text-gray-600">김해문화의전당, 클레이아크 김해미술관 등 문화예술 활동의 거점.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 3. 핵심 융합 전략 -->
+    <section id="strategy" class="py-20 md:py-28 bg-white">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">융합과 특화: 새로운 김해 컬처의 탄생</h2>
+            <p class="section-subtitle">
+                서울 중심의 문화를 따르는 것이 아닌, 김해만의 독특한 융합 예술을 창조하여
+                지방 중심의 문화 체질로 전환하는 기회를 만듭니다.
+            </p>
+            
+            <!-- 융합 프로세스 -->
+            <div class="flex flex-col md:flex-row items-center justify-center space-y-4 md:space-y-0 md:space-x-4 lg:space-x-8 mb-16">
+                <div class="text-center p-6 bg-gray-100 rounded-lg shadow-sm w-full md:w-1/4 fade-in-up" style="animation-delay: 0.1s;">
+                    <h4 class="text-lg font-bold text-teal-800">가야 역사 (Gaya)</h4>
+                    <span class="text-sm">개방성, 철기 문화</span>
+                </div>
+                <div class="text-2xl font-bold text-gray-500">+</div>
+                <div class="text-center p-6 bg-gray-100 rounded-lg shadow-sm w-full md:w-1/4 fade-in-up" style="animation-delay: 0.2s;">
+                    <h4 class="text-lg font-bold text-teal-800">현대 한국 (Korea)</h4>
+                    <span class="text-sm">K-Culture, 기술</span>
+                </div>
+                <div class="text-2xl font-bold text-gray-500">+</div>
+                <div class="text-center p-6 bg-gray-100 rounded-lg shadow-sm w-full md:w-1/4 fade-in-up" style="animation-delay: 0.3s;">
+                    <h4 class="text-lg font-bold text-teal-800">이주민 문화 (Global)</h4>
+                    <span class="text-sm">다양성, 본국 예술</span>
+                </div>
+                <div class="text-2xl font-bold text-teal-600 mx-4">→</div>
+                <div class="text-center p-8 bg-teal-600 text-white rounded-lg shadow-lg w-full md:w-1/3 fade-in-up" style="animation-delay: 0.4s;">
+                    <h4 class="text-2xl font-bold">새로운 글로컬 아트</h4>
+                    <span class="text-base">전 세계의 융합 문화 예술</span>
+                </div>
+            </div>
+
+            <!-- 특화 콘텐츠 -->
+            <div class="grid md:grid-cols-3 gap-8 mt-12">
+                <div class="card p-6 fade-in-up" style="animation-delay: 0.5s;">
+                    <h3 class="text-xl font-bold mb-3 text-teal-700">1. 김해 특화 콘텐츠 창출</h3>
+                    <p class="text-gray-600">
+                        가야의 역사를 이주민의 시각으로 재해석한 퓨전 사극, 
+                        다양한 언어와 문화가 공존하는 다문화 연극 및 영화를 제작 지원합니다.
+                        김해만의 새로운 마당놀이를 창출하여 모두의 축제 마당으로 승화시킵니다.
+                    </p>
+                </div>
+                <div class="card p-6 fade-in-up" style="animation-delay: 0.6s;">
+                    <h3 class="text-xl font-bold mb-3 text-teal-700">2. 글로벌 융합 예술제</h3>
+                    <p class="text-gray-600">
+                        김해를 무대로 전 세계의 융합 예술가들이 모이는 국제 페스티벌을 개최합니다.
+                        이주민 본국의 예술과 한국의 전통/현대 예술이 만나 새로운 장르를 탄생시키는
+                        혁신적인 실험의 장을 제공합니다.
+                    </p>
+                </div>
+                <div class="card p-6 fade-in-up" style="animation-delay: 0.7s;">
+                    <h3 class="text-xl font-bold mb-3 text-teal-700">3. 문화예술 & 관광 연계</h3>
+                    <p class="text-gray-600">
+                        문화예술 그 자체가 관광 자원이 됩니다. 
+                        '글로컬 아트 투어' 코스를 개발하고, 이주민 테마 거리, 
+                        가야 유적지를 연계한 스토리텔링 관광 상품을 기획하여 
+                        지역 경제 활성화에 기여합니다.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 4. 글로컬 문화예술 학교 -->
+    <section id="school" class="py-20 md:py-28 bg-teal-800 text-white">
+        <div class="container mx-auto px-6">
+            <div class="md:flex items-center">
+                <div class="md:w-1/2 md:pr-12 mb-10 md:mb-0">
+                    <h2 class="text-3xl md:text-4xl font-bold mb-4">글로컬 문화예술 학교 (Glocal Arts School)</h2>
+                    <p class="text-lg text-teal-100 mb-6">
+                        이주민과 지역 청년들이 문화예술 분야의 비전을 품고 성장하도록 돕는
+                        인큐베이터입니다. 단순한 교육을 넘어, 그들의 독창적인 문화를
+                        글로컬 융합 예술로 승화시키는 전문 단체로 기능합니다.
+                    </p>
+                    <ul class="space-y-3 text-teal-50">
+                        <li class="flex items-start">
+                            <svg class="h-6 w-6 text-teal-300 mr-2 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.745 3.745 0 013.296-1.043A3.745 3.745 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.745 3.745 0 011.043 3.296A3.745 3.745 0 0121 12z" /></svg>
+                            <span><b>비전 제시:</b> 문화예술 분야 리더로 성장하기 위한 멘토링 및 비전 캠프</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="h-6 w-6 text-teal-300 mr-2 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.745 3.745 0 013.296-1.043A3.745 3.745 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.745 3.745 0 011.043 3.296A3.745 3.745 0 0121 12z" /></svg>
+                            <span><b>전문 교육:</b> 융합 공연 기획, 디지털 미디어 아트, 전통 예술의 현대화 교육</span>
+                        </li>
+                        <li class="flex items-start">
+                            <svg class="h-6 w-6 text-teal-300 mr-2 flex-shrink-0" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.745 3.745 0 013.296-1.043A3.745 3.745 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.745 3.745 0 011.043 3.296A3.745 3.745 0 0121 12z" /></svg>
+                            <span><b>창작 지원:</b> 아이디어를 실제 작품으로 구현하는 인큐베이팅 및 네트워킹 지원</span>
+                        </li>
+                    </ul>
+                </div>
+                <div class="md:w-1/2">
+                    <img src="https://placehold.co/600x450/FFFFFF/333333?text=Glocal+Arts+School" 
+                         onerror="this.src='https://placehold.co/600x450/FFFFFF/333333?text=Glocal+Arts+School'"
+                         alt="글로컬 아트 스쿨에서 교육받는 모습" class="rounded-lg shadow-xl w-full h-full object-cover">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 5. 연결의 네트워크 -->
+    <section id="network" class="py-20 md:py-28 bg-gray-100">
+        <div class="container mx-auto px-6">
+            <h2 class="section-title">연결의 네트워크: 모두가 함께 만듭니다</h2>
+            <p class="section-subtitle">
+                글로컬브릿지는 이 모든 과정을 연결하는 허브입니다.
+                지자체, 정부, 민간, 그리고 국제 사회와의 긴밀한 협력을 구축합니다.
+            </p>
+            <div class="max-w-5xl mx-auto">
+                <div class="bg-white p-8 rounded-xl shadow-lg">
+                    <div class="grid grid-cols-2 md:grid-cols-5 gap-8 text-center">
+                        <div class="flex flex-col items-center">
+                            <div class="p-4 bg-teal-100 text-teal-700 rounded-full mb-3">
+                                <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M10.125 2.25h-4.5c-.621 0-1.125.504-1.125 1.125v17.25c0 .621.504 1.125 1.125 1.125h12.75c.621 0 1.125-.504 1.125-1.125v-9M10.125 2.25h.375a9 9 0 019 9v.375M10.125 2.25A3.375 3.375 0 0113.5 5.625v1.5c0 .621.504 1.125 1.125 1.125h1.5a3.375 3.375 0 013.375 3.375M9 15l2.25 2.25 5.25-5.25" /></svg>
+                            </div>
+                            <span class="font-semibold">국가 / 중앙정부</span>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <div class="p-4 bg-teal-100 text-teal-700 rounded-full mb-3">
+                                <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M2.25 12l8.954-8.955c.44-.439 1.152-.439 1.591 0L21.75 12M4.5 9.75v10.125c0 .621.504 1.125 1.125 1.125H9.75v-4.875c0-.621.504-1.125 1.125-1.125h2.25c.621 0 1.125.504 1.125 1.125V21h4.125c.621 0 1.125-.504 1.125-1.125V9.75M8.25 21h8.25" /></svg>
+                            </div>
+                            <span class="font-semibold">김해시 (지자체)</span>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <div class="p-4 bg-teal-100 text-teal-700 rounded-full mb-3">
+                                <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M18 18.72a9.094 9.094 0 003.741-.479 3 3 0 00-4.682-2.72m-4.682-2.72a3 3 0 01-4.682 2.72 9.094 9.094 0 013.741.479m-4.682-2.72a9.094 9.094 0 01-3.741-.479 3 3 0 014.682-2.72m4.682 2.72v.003" /></svg>
+                            </div>
+                            <span class="font-semibold">민간단체 (NGO)</span>
+                        </div>
+                        <div class="flex flex-col items-center">
+                            <div class="p-4 bg-teal-100 text-teal-700 rounded-full mb-3">
+                                <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M15.182 15.182a4.5 4.5 0 01-6.364 0M21 12a9 9 0 11-18 0 9 9 0 0118 0zM9.75 9.75c0-1.1.4-2 1.125-2.232A.75.75 0 0112 7.5c.69 0 1.152.324 1.125 1.018a.75.75 0 01-1.125.732c-.11-.033-.188-.133-.25-.232a.84.84 0 00-.437-.33c-.317-.11-.7.013-.886.328a1.83 1.83 0 00-.232 1.418.5.5 0 00.533.398c.39.093.815-.12.919-.53a.75.75 0 011.32.516c-.027 1.05-.81 1.907-1.808 2.062a.75.75 0 01-.442-.26C11.313 14.5 10.5 13.5 10.5 12.25v-.5a.75.75 0 01.75-.75c.206 0 .393.055.54.148a.75.75 0 01-.44.252" /></svg>
+                            </div>
+                            <span class="font-semibold">이주민 단체</span>
+                        </div>
+                        <div class="flex flex-col items-center col-span-2 md:col-span-1">
+                            <div class="p-4 bg-teal-100 text-teal-700 rounded-full mb-3">
+                                <svg class="h-8 w-8" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M12 21a9.004 9.004 0 008.716-6.747M12 21a9.004 9.004 0 01-8.716-6.747M12 21c.24 0 .468.02.69.058M12 21c-.24 0-.468.02-.69.058m0-3.112v.003m.69 3.055v.003m0 0a.75.75 0 01.99 0m-2.07 0a.75.75 0 00.99 0m2.07 0v.003m0 0a.75.75 0 00.99 0m-2.07 0a.75.75 0 01.99 0m-4.14 0v.003m0 0a.75.75 0 01.99 0m-2.07 0a.75.75 0 00.99 0m2.07 0v.003m0 0a.75.75 0 00.99 0m-2.07 0a.75.75 0 01.99 0M12 3c-4.97 0-9 4.03-9 9s4.03 9 9 9c.24 0 .468-.02.69-.058m1.2 0c.222.038.45.058.69.058 4.97 0 9-4.03 9-9s-4.03-9-9-9c-.24 0-.468.02-.69.058m-1.2 0c-.222.038-.45.058-.69.058-4.97 0-9 4.03-9 9s4.03 9 9 9m0-9v.004m0-4.004v.004" /></svg>
+                            </div>
+                            <span class="font-semibold">이주민 본국 (국제교류)</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- 바닥글 -->
+    <footer class="bg-gray-800 text-gray-300 py-12">
+        <div class="container mx-auto px-6 text-center">
+            <p class="text-2xl font-bold text-white mb-2">Glocal Bridge GIMHAE</p>
+            <p class="mb-4">김해의 모든 문화가 만나 세계로 흐릅니다.</p>
+            <p class="text-sm">&copy; 2025 Glocal Bridge Gimhae. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
